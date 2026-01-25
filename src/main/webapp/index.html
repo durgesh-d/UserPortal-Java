@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login Page</title>
+<style>
+    body {
+        background: aqua;
+        font-family: 'Poppins', sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+    .form-box {
+        background: #fff;
+        border-radius: 15px;
+        width: 340px;
+        padding: 25px 30px;
+    }
+    h2 {
+        text-align: center;
+        color: #333;
+        margin-bottom: 20px;
+    }
+    label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 6px;
+        color: #333;
+    }
+    input[type="text"],
+    input[type="password"],
+    input[type="number"] {
+        width: 100%;
+        padding: 8px 10px;
+        border: 1px solid #bbb;
+        border-radius: 5px;
+        outline: none;
+        margin-bottom: 15px;
+        transition: 0.3s;
+    }
+    input:focus {
+        border-color: #4aa3df;
+        box-shadow: 0 0 5px rgba(74, 163, 223, 0.5);
+    }
+    input[type="submit"] {
+        width: 100%;
+        padding: 10px;
+        border: none;
+        background-color: #4aa3df;
+        color: white;
+        font-weight: bold;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    input[type="submit"]:hover {
+        background-color: #357ab8;
+    }
+    a {
+        display: block;
+        text-align: center;
+        text-decoration: none;
+        color: #4aa3df;
+        font-size: 14px;
+        margin-top: 10px;
+    }
+    a:hover {
+        color: #2f6ca8;
+    }
+</style>
+</head>
+<body>
+    <div class="form-box">
+        <h2>Login</h2>
+        <form action="login" method="post">
+            <label>UserName :</label>
+            <input type="text" name="username">
+
+            <label>Password :</label>
+            <input type="password" name="pass">
+
+            <input type="submit" value="Login">
+            <a href="register.html">New User???</a>
+        </form>
+    </div>
+</body>
+</html>
